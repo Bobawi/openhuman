@@ -160,7 +160,7 @@ Already self-host [agentmemory](https://github.com/rohitg00/agentmemory) across 
 
 High-level comparison (products evolve, so verify against each vendor). OpenHuman is built to **minimize vendor sprawl**, keep **workflow knowledge on-device**, and give the agent a **persistent memory** of your data, not only chat.
 
-|                     | Claude Cowork     | OpenClaw          | Hermes Agent      | OpenHuman                          |
+|                     | Claude Cowork      | OpenClaw          | Hermes Agent      | OpenHuman                          |
 | ------------------- | ----------------- | ----------------- | ----------------- | ---------------------------------- |
 | **Open-source**     | 🚫 Proprietary    | ✅ MIT            | ✅ MIT            | ✅ GNU                             |
 | **Simple to start** | ✅ Desktop + CLI  | ⚠️ Terminal-first | ⚠️ Terminal-first | ✅ Clean UI, minutes               |
